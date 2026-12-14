@@ -1,4 +1,7 @@
 # cssf
+
+** Aetos One has revisited and revised the CSSF, and will be sponsoring it going forward. You can watch/star the updated CSSF here: https://github.com/aetos-one-jerod/cssf **
+
 Common Sense Security Framework
 
 The goal of the Common Sense Security Framework (CSSF) is to help business owners identify those fundamental controls they need to have in place in order to protect the systems and applications on which their business relies.
